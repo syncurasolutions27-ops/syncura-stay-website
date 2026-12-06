@@ -141,11 +141,38 @@ h3 { font-size: 1.26rem; font-weight: 700; letter-spacing: -.015em; }
   background: rgb(246 245 240 / .92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid transparent;
-  transition: border-color .25s, box-shadow .25s;
+  transition: background .3s ease, border-color .25s, box-shadow .25s;
 }
 .site-head.scrolled {
   border-bottom-color: var(--line);
   box-shadow: 0 4px 20px -10px rgb(11 14 16 / .12);
+}
+.site-head.transparent {
+  position: fixed;
+  left: 0;
+  right: 0;
+  background: linear-gradient(180deg, rgb(11 14 16 / .52) 0%, rgb(11 14 16 / 0) 100%);
+  backdrop-filter: none;
+  border-bottom: 0;
+  box-shadow: none;
+}
+.site-head.transparent .logo-dark { display: none; }
+.site-head.transparent.scrolled {
+  background: rgb(11 14 16 / .32);
+  backdrop-filter: blur(10px);
+  border-bottom: 0;
+  box-shadow: none;
+}
+.site-head.transparent .nav a:not(.btn) {
+  color: var(--white);
+  text-shadow: 0 1px 8px rgb(0 0 0 / .45);
+  background-image: linear-gradient(var(--teal-light), var(--teal-light));
+}
+.site-head.transparent .nav a:not(.btn):hover { color: var(--teal-light); }
+.site-head.transparent .menu-btn {
+  background: rgb(11 14 16 / .45);
+  border-color: rgb(255 255 255 / .3);
+  color: var(--white);
 }
 .head-row { display: flex; align-items: center; gap: 28px; height: 74px; }
 .brand img { width: 176px; height: auto; }
@@ -174,7 +201,7 @@ h3 { font-size: 1.26rem; font-weight: 700; letter-spacing: -.015em; }
 .hero {
   position: relative;
   overflow: hidden;
-  padding: clamp(72px, 9.5vw, 120px) 0 clamp(92px, 10.5vw, 136px);
+  padding: clamp(118px, 13vw, 168px) 0 clamp(92px, 10.5vw, 136px);
   background-color: var(--night);
   color: #e2e8f0;
 }
@@ -1576,6 +1603,7 @@ textarea { min-height: 108px; resize: vertical; }
     box-shadow: 0 18px 36px -18px rgb(11 14 16 / .2);
   }
   .js .nav.open { display: flex; }
+  .site-head.transparent .nav.open a:not(.btn) { color: var(--ink); text-shadow: none; }
   html:not(.js) .menu-btn { display: none; }
   html:not(.js) .head-row { flex-wrap: wrap; height: auto; padding: 14px 0; }
 }
