@@ -49,7 +49,7 @@
   <main id="main">
     <section class="hero">
       <div class="wrap hero-split">
-        <div>
+        <div class="hero-content">
           <p class="kicker">Motel management platform</p>
           <h1>Motel software that <em>keeps up</em> with your front desk</h1>
           <p class="lead">Check walk-ins in, track every room in Tab View, manage weekly and monthly stays, and close
@@ -67,96 +67,16 @@
           </div>
         </div>
 
-        <div class="hero-visual">
-          <div class="board reveal in">
-            <div class="board-bar">
-              <span><span class="board-dots" aria-hidden="true"><span></span><span></span><span></span></span><b>Syncura
-                  Stay</b> / Tab View (click any room)</span>
-              <span class="board-stats"><span>12 rooms</span><span>Occupied: 42%</span></span>
-            </div>
-            <div class="app-tabs" aria-label="Syncura Stay tab view">
-              <span class="app-tab active">Room Board</span>
-              <span class="app-tab">Quick Stay</span>
-              <span class="app-tab">Reservations</span>
-              <span class="app-tab">Folios</span>
-              <span class="app-tab">Night Audit</span>
-            </div>
-            <div class="board-body">
-              <div class="board-controls">
-                <div class="tabs" role="group" aria-label="Filter sample rooms">
-                  <button type="button" data-filter="all" aria-pressed="true">All</button>
-                  <button type="button" data-filter="vc vi" aria-pressed="false">Ready</button>
-                  <button type="button" data-filter="oc do" aria-pressed="false">In house</button>
-                  <button type="button" data-filter="vd" aria-pressed="false">Dirty</button>
-                  <button type="button" data-filter="ooo oos" aria-pressed="false">Off sale</button>
-                </div>
-              </div>
-              <div class="rooms">
-                <button type="button" class="room vc"
-                  data-info="<span><strong>Room 101 · Standard King</strong> · Vacant Clean, ready for walk-in or Quick Stay check-in.</span><span>Rate: $79/night · Balance: $0.00</span>">
-                  <div class="room-top"><strong>101</strong><span class="room-rate">$79/n</span></div><small>Standard
-                    King</small><span class="chip">VC Clean</span>
-                </button>
-                <button type="button" class="room oc selected"
-                  data-info="<span><strong>Room 102 · Double Queen</strong> · Guest: M. Alvarez (Weekly rate · 4 nights left).</span><span>Rate: $420/wk · Balance: $0.00</span>">
-                  <div class="room-top"><strong>102</strong><span class="room-rate">$420/w</span></div><small>Double
-                    Queen</small><span class="chip">OC Occupied</span>
-                </button>
-                <button type="button" class="room do"
-                  data-info="<span><strong>Room 103 · Standard King</strong> · Due out today by 11:00 AM. Folio settled.</span><span>Rate: $85/night · Balance: $0.00</span>">
-                  <div class="room-top"><strong>103</strong><span class="room-rate">$85/n</span></div><small>Standard
-                    King</small><span class="chip">DO Due out</span>
-                </button>
-                <button type="button" class="room vd"
-                  data-info="<span><strong>Room 104 · King Suite</strong> · Checked out at 10:15 AM. Housekeeping task assigned.</span><span>Status: Vacant Dirty · Priority: High</span>">
-                  <div class="room-top"><strong>104</strong><span class="room-rate">$105/n</span></div><small>King
-                    Suite</small><span class="chip">VD Dirty</span>
-                </button>
-                <button type="button" class="room ooo"
-                  data-info="<span><strong>Room 105 · Double Queen</strong> · Out of order: A/C compressor repair logged.</span><span>Guest moved to Room 110 · Folio intact</span>">
-                  <div class="room-top"><strong>105</strong><span class="room-rate">Repair</span></div><small>Double
-                    Queen</small><span class="chip">OOO Repair</span>
-                </button>
-                <button type="button" class="room oc"
-                  data-info="<span><strong>Room 106 · Standard King</strong> · Guest: R. Patel (Monthly extended stay, tax-exempt rule active).</span><span>Rate: $1,350/mo · Paid</span>">
-                  <div class="room-top"><strong>106</strong><span class="room-rate">$1350/m</span></div><small>Standard
-                    King</small><span class="chip">OC Occupied</span>
-                </button>
-                <button type="button" class="room vi"
-                  data-info="<span><strong>Room 107 · King Suite</strong> · Cleaned and inspected by supervisor. Ready to assign.</span><span>Rate: $105/night · Balance: $0.00</span>">
-                  <div class="room-top"><strong>107</strong><span class="room-rate">$105/n</span></div><small>King
-                    Suite</small><span class="chip">VI Inspected</span>
-                </button>
-                <button type="button" class="room ar"
-                  data-info="<span><strong>Room 108 · Double Queen</strong> · Reservation arriving at 3:00 PM (2 nights, deposit paid).</span><span>Balance due: $112.40</span>">
-                  <div class="room-top"><strong>108</strong><span class="room-rate">$92/n</span></div><small>Double
-                    Queen</small><span class="chip">AR Arriving</span>
-                </button>
-              </div>
-              <div class="room-detail" id="room-detail" aria-live="polite">
-                <span><strong>Room 102 · Double Queen</strong> · Guest: M. Alvarez (Weekly rate · 4 nights left).</span>
-                <span>Rate: $420/wk · Balance: $0.00</span>
-              </div>
-            </div>
-          </div>
-          <div class="hero-chips">
-            <span class="glass-chip"><b>Quick Stay</b> Walk-in check-in</span>
-            <span class="glass-chip"><b>Ambir 690gt</b> ID scan ready</span>
-            <span class="glass-chip"><b>Night Audit</b> Readiness check</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="facts" aria-label="At a glance">
-      <div class="wrap">
-        <ul>
-          <li><strong>15 to 100+ rooms</strong>Sized for independent motels and small hotels.</li>
-          <li><strong>Mac and Windows</strong>Runs in any modern browser and installs like an app.</li>
-          <li><strong>Daily to monthly</strong>Nightly, weekly, monthly and custom rates with long-stay tax rules.</li>
-          <li><strong>Role-based access</strong>Each staff member sees only what their job requires.</li>
+        <ul class="hero-points" aria-label="At a glance">
+          <li><strong>15 to 100+ rooms</strong><span>Sized for independent motels and small hotels.</span></li>
+          <li><strong>Mac and Windows</strong><span>Runs in any modern browser and installs like an app.</span></li>
+          <li><strong>Daily to monthly</strong><span>Nightly, weekly, monthly and custom rates with long-stay tax rules.</span></li>
+          <li><strong>Role-based access</strong><span>Each staff member sees only what their job requires.</span></li>
         </ul>
       </div>
+      <svg class="hero-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#ffffff" d="M0,28 C360,76 1080,-8 1440,36 L1440,72 L0,72 Z"/>
+      </svg>
     </section>
 
     <section class="section white">
@@ -164,101 +84,80 @@
         <p class="kicker reveal">Inside the workflow</p>
         <h2 class="reveal">Easy to learn for new desk staff</h2>
         <p class="lead reveal">Most motel owners tell us they cannot afford two weeks of training every time someone new
-          covers the desk. Click a task below to see how Syncura Stay keeps daily work simple.</p>
+          covers the desk. Here is how Syncura Stay keeps daily work simple, all in one view.</p>
 
-        <div class="workflow-tabs" role="tablist" aria-label="Key workflows">
-          <button type="button" role="tab" aria-selected="true" aria-controls="wf-checkin" id="tab-checkin">Quick Stay
-            check-in</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="wf-rates" id="tab-rates">Weekly &amp;
-            monthly rates</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="wf-audit" id="tab-audit">Night
-            audit</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="wf-hk" id="tab-hk">Housekeeping &amp;
-            repairs</button>
-        </div>
+        <div class="wf-bento">
+          <article class="wf-card wf-dark wf-wide reveal">
+            <span class="wf-bento-num" aria-hidden="true">01</span>
+            <h3>Quick Stay check-in</h3>
+            <p>Walk-ins, Ambir ID scan and returning guest alerts.</p>
+            <div class="wf-pills">
+              <span>Walk-ins</span>
+              <span>Ambir ID scan</span>
+              <span>Returning guest alerts</span>
+            </div>
+            <div class="mini-ui" aria-label="Quick Stay preview">
+              <div class="mini-ui-head"><span>QUICK STAY</span><span class="chip vd">Walk-in</span></div>
+              <div class="mini-row"><span>Room 101 · Standard King</span><strong>Ready</strong></div>
+              <div class="mini-row"><span>Guest · Returning (3rd stay)</span><strong>Welcome back</strong></div>
+              <div class="mini-row"><span>Rate · Daily ($79.00)</span><strong>Nightly applied</strong></div>
+            </div>
+          </article>
 
-        <div class="workflow-panel" id="wf-checkin" role="tabpanel" aria-labelledby="tab-checkin">
-          <div>
-            <h3>Check a walk-in guest in without hunting through menus</h3>
-            <p style="margin-top:12px">Pick an open room from the board, scan a driver license with the Ambir nScan
-              690gt, or enter guest details once. Syncura Stay remembers returning guests and flags VIP or do-not-rent
-              records automatically.</p>
-            <ul class="ticks">
-              <li>Auto-fill name, DOB, address and license number</li>
-              <li>Print registration card and key jacket in one click</li>
-              <li>Move a guest to another room with the folio intact</li>
-            </ul>
-          </div>
-          <div class="mini-ui" aria-label="Quick Stay preview">
-            <div class="mini-ui-head"><span>QUICK STAY · ROOM 101</span><span class="chip vc">VC Clean</span></div>
-            <div class="mini-row"><span>Guest</span><strong>Walk-in (Returning · 3rd stay)</strong></div>
-            <div class="mini-row"><span>ID scan</span><strong>OH Driver License · Verified</strong></div>
-            <div class="mini-row"><span>Rate plan</span><strong>Standard King · Daily ($79.00)</strong></div>
-            <div class="mini-row"><span>Payment recorded</span><strong>Card terminal · $88.48 paid</strong></div>
-          </div>
-        </div>
+          <article class="wf-card wf-teal reveal d1">
+            <span class="wf-bento-num" aria-hidden="true">02</span>
+            <h3>Weekly &amp; monthly rates</h3>
+            <p>Extended stays, deposits and auto tax-exempt rules.</p>
+            <div class="wf-pills">
+              <span>Extended stays</span>
+              <span>Deposits</span>
+              <span>Tax-exempt rules</span>
+            </div>
+            <div class="mini-ui" aria-label="Long stays preview">
+              <div class="mini-ui-head"><span>LONG STAYS</span><span class="chip vd">Weekly</span></div>
+              <div class="mini-row"><span>Room 102 · Double Queen</span><strong>4 nights left</strong></div>
+              <div class="mini-row"><span>Deposit</span><strong>Held</strong></div>
+              <div class="mini-row"><span>Tax</span><strong>Exempt rule applied</strong></div>
+            </div>
+          </article>
 
-        <div class="workflow-panel" id="wf-rates" role="tabpanel" aria-labelledby="tab-rates" hidden>
-          <div>
-            <h3>Stop calculating extended stays and tax exemptions by hand</h3>
-            <p style="margin-top:12px">Independent motels often mix nightly travelers with weekly and monthly guests.
-              Set daily, weekly, monthly or custom rates and let Syncura Stay apply your state or local long-stay tax
-              rules automatically.</p>
-            <ul class="ticks">
-              <li>Radio-button rate selection (daily, weekly, monthly, custom)</li>
-              <li>Clear running balance for charges, deposits and refunds</li>
-              <li>Downloadable PDF folio invoice for any stay</li>
-            </ul>
-          </div>
-          <div class="mini-ui" aria-label="Folio preview">
-            <div class="mini-ui-head"><span>FOLIO #F-2048 · ROOM 106</span><span class="chip oc">Monthly</span></div>
-            <div class="mini-row"><span>Rate type</span><strong>Monthly extended stay</strong></div>
-            <div class="mini-row"><span>Room charge (30 nights)</span><strong>$1,350.00</strong></div>
-            <div class="mini-row"><span>Long-stay lodging tax</span><strong>$0.00 (Exempt rule)</strong></div>
-            <div class="mini-row"><span>Balance due</span><strong>$0.00</strong></div>
-          </div>
-        </div>
+          <article class="wf-card wf-light reveal d2">
+            <span class="wf-bento-num" aria-hidden="true">03</span>
+            <h3>Night audit</h3>
+            <p>Readiness checklist, cash drawers and date rollover.</p>
+            <div class="wf-pills">
+              <span>Readiness checklist</span>
+              <span>Cash drawers</span>
+              <span>Date rollover</span>
+            </div>
+            <div class="mini-ui" aria-label="Night audit preview">
+              <div class="mini-ui-head"><span>NIGHT AUDIT</span><span class="chip vd">Tonight</span></div>
+              <div class="mini-row"><span>Readiness checklist</span><strong>Complete</strong></div>
+              <div class="mini-row"><span>Cash drawers</span><strong>Counted</strong></div>
+              <div class="mini-row"><span>Date rollover</span><strong>Ready</strong></div>
+            </div>
+          </article>
 
-        <div class="workflow-panel" id="wf-audit" role="tabpanel" aria-labelledby="tab-audit" hidden>
-          <div>
-            <h3>Close the business day with a clear readiness check</h3>
-            <p style="margin-top:12px">Night audit should not feel like guesswork. Before rolling the date forward,
-              Syncura Stay shows pending arrivals, overdue check-outs, and open balances in one checklist.</p>
-            <ul class="ticks">
-              <li>Open and close cash drawers by shift</li>
-              <li>Post room charges and taxes in one step</li>
-              <li>Export occupancy and revenue reports to Excel</li>
-            </ul>
-          </div>
-          <div class="mini-ui" aria-label="Night audit preview">
-            <div class="mini-ui-head"><span>NIGHT AUDIT READINESS</span><span class="chip ar">Ready</span></div>
-            <div class="mini-row"><span>Pending arrivals</span><strong>0 remaining</strong></div>
-            <div class="mini-row"><span>Overdue check-outs</span><strong>1 flagged (Room 103)</strong></div>
-            <div class="mini-row"><span>Cash drawer variance</span><strong>$0.00</strong></div>
-            <div class="mini-row"><span>Business date</span><strong>Dec 02 &rarr; Dec 03</strong></div>
-          </div>
-        </div>
-
-        <div class="workflow-panel" id="wf-hk" role="tabpanel" aria-labelledby="tab-hk" hidden>
-          <div>
-            <h3>Keep housekeeping and maintenance synced with the desk</h3>
-            <p style="margin-top:12px">When a guest checks out, the room switches to Vacant Dirty automatically. Assign
-              cleaning tasks, log repair priorities, and put rooms Out of Order without calling across the property.</p>
-            <ul class="ticks">
-              <li>Track Dirty, Clean and Inspected room states</li>
-              <li>Log maintenance issues with priority levels</li>
-              <li>Keep broken rooms off sale until repaired</li>
-            </ul>
-          </div>
-          <div class="mini-ui" aria-label="Housekeeping preview">
-            <div class="mini-ui-head"><span>HOUSEKEEPING &amp; REPAIRS</span><span class="chip vd">2 Dirty</span></div>
-            <div class="mini-row"><span>Room 104 · King Suite</span><strong>Vacant Dirty · Assigned</strong></div>
-            <div class="mini-row"><span>Room 107 · King Suite</span><strong>Inspected · Ready to sell</strong></div>
-            <div class="mini-row"><span>Room 105 · Double Queen</span><strong>OOO · A/C repair (High)</strong></div>
-            <div class="mini-row"><span>Room 112 · Standard King</span><strong>OOS · Deep clean</strong></div>
-          </div>
+          <article class="wf-card wf-dark wf-wide reveal d3">
+            <span class="wf-bento-num" aria-hidden="true">04</span>
+            <h3>Housekeeping &amp; repairs</h3>
+            <p>Keep housekeeping and maintenance synced with the desk. Check-out switches a room to Vacant Dirty automatically.</p>
+            <div class="wf-pills">
+              <span>Live room status</span>
+              <span>Cleaning tasks</span>
+              <span>OOO holds</span>
+            </div>
+            <div class="mini-ui" aria-label="Housekeeping preview">
+              <div class="mini-ui-head"><span>HOUSEKEEPING &amp; REPAIRS</span><span class="chip vd">2 Dirty</span></div>
+              <div class="mini-row"><span>Room 104 · King Suite</span><strong>Vacant Dirty · Assigned</strong></div>
+              <div class="mini-row"><span>Room 107 · King Suite</span><strong>Inspected · Ready to sell</strong></div>
+              <div class="mini-row"><span>Room 105 · Double Queen</span><strong>OOO · A/C repair (High)</strong></div>
+              <div class="mini-row"><span>Room 112 · Standard King</span><strong>OOS · Deep clean</strong></div>
+            </div>
+          </article>
         </div>
       </div>
+      <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#eceae3" d="M0,36 C420,-6 1020,72 1440,26 L1440,72 L0,72 Z"/></svg>
     </section>
 
     <section class="section paper-alt">
@@ -268,10 +167,19 @@
           <h2>Faster check-ins when travelers pull in at once</h2>
           <p class="lead" style="margin-top:14px">Independent motels do not have back-office teams. The person greeting
             guests at the counter also handles phone bookings, cash drawers and room moves.</p>
-          <ul class="ticks" style="margin-top:20px">
-            <li>Switch between Room Board, Quick Stay and Folios in Tab View</li>
-            <li>Auto-fill U.S. driver licenses with the Ambir nScan 690gt</li>
-            <li>Spot returning guests, VIPs and do-not-rent flags immediately</li>
+          <ul class="icon-list" style="margin-top:22px">
+            <li>
+              <span class="icon-box" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="9" y1="4" x2="9" y2="10"/></svg></span>
+              <span>Switch between Room Board, Quick Stay and Folios in Tab View</span>
+            </li>
+            <li>
+              <span class="icon-box" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="12" r="2.2"/><line x1="13" y1="10" x2="19" y2="10"/><line x1="13" y1="14" x2="17" y2="14"/></svg></span>
+              <span>Auto-fill U.S. driver licenses with the Ambir nScan 690gt</span>
+            </li>
+            <li>
+              <span class="icon-box" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+              <span>Spot returning guests, VIPs and do-not-rent flags immediately</span>
+            </li>
           </ul>
           <div class="actions">
             <a class="btn btn-primary" href="id-scanner-check-in.html">See ID scanner check-in <span class="arrow"
@@ -281,82 +189,58 @@
         <div class="photo-frame reveal d1">
           <img src="assets/img/motel-front-desk.jpg" alt="Independent motel front desk staff checking in a guest"
             loading="lazy">
-          <span class="photo-badge"><b>Quick Stay</b> · Walk-in check-in in seconds</span>
         </div>
       </div>
+      <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b0e10" d="M0,28 C360,72 1080,-6 1440,34 L1440,72 L0,72 Z"/></svg>
     </section>
 
-    <section class="section">
-      <div class="wrap split">
-        <div class="sticky">
+    <section class="section night">
+      <div class="wrap">
+        <div class="reveal" style="max-width:600px">
           <p class="kicker">One day at the desk</p>
           <h2>Follow a normal shift, start to close</h2>
-          <p>A motel day runs by the clock, not by software menus. Here is how Syncura Stay supports each part of the
-            shift.</p>
+          <p style="margin-top:14px">A motel day runs by the clock, not by software menus. Here is how Syncura Stay supports each part of the shift.</p>
         </div>
-        <ol class="timeline">
-          <li class="reveal"><time>7:00 AM</time>
-            <div>
-              <h3>Open the shift and see the house</h3>
-              <p>Open your cash drawer, then check who is due out, which rooms are dirty and what arrivals are
-                scheduled.</p>
-            </div>
+
+        <ol class="shift-track reveal">
+          <li>
+            <span class="shift-node" aria-hidden="true"></span>
+            <time>7:00 AM</time>
+            <h3>Open the shift and see the house</h3>
+            <p>Open your cash drawer, then check who is due out, which rooms are dirty and what arrivals are scheduled.</p>
+            <span class="shift-pill">Cash drawer</span>
           </li>
-          <li class="reveal d1"><time>11:00 AM</time>
-            <div>
-              <h3>Check-outs and cleaning</h3>
-              <p>Settle the folio and check the guest out. The room turns dirty and a cleaning task queues for
-                housekeeping.</p>
-            </div>
+          <li>
+            <span class="shift-node" aria-hidden="true"></span>
+            <time>11:00 AM</time>
+            <h3>Check-outs and cleaning</h3>
+            <p>Settle the folio and check the guest out. The room turns dirty and a cleaning task queues for housekeeping.</p>
+            <span class="shift-pill">Task queued</span>
           </li>
-          <li class="reveal d2"><time>3:00 PM</time>
-            <div>
-              <h3>Arrivals and walk-ins</h3>
-              <p>Check in a reservation, or use Quick Stay for the family who just pulled in. Scan the license and guest
-                details fill in.</p>
-            </div>
+          <li>
+            <span class="shift-node" aria-hidden="true"></span>
+            <time>3:00 PM</time>
+            <h3>Arrivals and walk-ins</h3>
+            <p>Check in a reservation, or use Quick Stay for the family who just pulled in. Scan the license and guest details fill in.</p>
+            <span class="shift-pill">Quick Stay</span>
           </li>
-          <li class="reveal d1"><time>9:00 PM</time>
-            <div>
-              <h3>Late room switches</h3>
-              <p>Air conditioner out in 105? Move the guest to another room, keep the folio intact and log the repair.
-              </p>
-            </div>
+          <li>
+            <span class="shift-node" aria-hidden="true"></span>
+            <time>9:00 PM</time>
+            <h3>Late room switches</h3>
+            <p>Air conditioner out in 105? Move the guest to another room, keep the folio intact and log the repair.</p>
+            <span class="shift-pill">Folio intact</span>
           </li>
-          <li class="reveal d2"><time>12:00 AM</time>
-            <div>
-              <h3>Night audit</h3>
-              <p>Review open items, post room charges and taxes, and roll the business date forward cleanly.</p>
-            </div>
+          <li>
+            <span class="shift-node" aria-hidden="true"></span>
+            <time>12:00 AM</time>
+            <h3>Night audit</h3>
+            <p>Review open items, post room charges and taxes, and roll the business date forward cleanly.</p>
+            <span class="shift-pill">Date rollover</span>
           </li>
         </ol>
       </div>
-    </section>
-
-    <section class="section white">
-      <div class="wrap split">
-        <div class="sticky">
-          <p class="kicker">Built for readability</p>
-          <h2>Status colors you can tell apart at 2 AM</h2>
-          <p>Operators using older motel software complain about two things: room colors that look alike and pale grey
-            text that is hard to read. We fixed both from day one.</p>
-        </div>
-        <div class="reveal">
-          <p>Every room status pairs a distinct color with a clear letter code, so staff never have to guess from color
-            alone. All text uses dark, high-contrast ink, and you can zoom the layout out to fit more rooms on one
-            screen.</p>
-          <ul class="ticks legend" style="margin-top:22px">
-            <li><span class="chip vc">VC</span> Vacant clean, ready to sell</li>
-            <li><span class="chip vi">VI</span> Inspected and verified</li>
-            <li><span class="chip vd">VD</span> Vacant dirty, needs cleaning</li>
-            <li><span class="chip oc">OC</span> Occupied in-house guest</li>
-            <li><span class="chip ar">AR</span> Arriving today</li>
-            <li><span class="chip do">DO</span> Due out today</li>
-            <li><span class="chip ooo">OOO</span> Out of order (maintenance)</li>
-            <li><span class="chip oos">OOS</span> Out of service (hold)</li>
-          </ul>
-        </div>
-      </div>
+      <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#eceae3" d="M0,36 C420,-6 1020,72 1440,26 L1440,72 L0,72 Z"/></svg>
     </section>
 
     <section class="section paper-alt">
@@ -366,25 +250,80 @@
           <h2>Keep housekeeping and repairs synced with the desk</h2>
           <p class="lead" style="margin-top:14px">Every check-out marks the room Vacant Dirty automatically, so
             housekeeping knows which rooms to turn over first and the desk never sells an uninspected room.</p>
-          <ul class="ticks" style="margin-top:20px">
-            <li>Track Dirty, Clean and Inspected room statuses live</li>
-            <li>Log A/C, plumbing or maintenance tickets by priority</li>
-            <li>Keep broken rooms Out of Order until repairs finish</li>
+          <ul class="icon-list" style="margin-top:22px">
+            <li>
+              <span class="icon-box" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
+              <span>Track Dirty, Clean and Inspected room statuses live</span>
+            </li>
+            <li>
+              <span class="icon-box" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+              <span>Log A/C, plumbing or maintenance tickets by priority</span>
+            </li>
+            <li>
+              <span class="icon-box" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg></span>
+              <span>Keep broken rooms Out of Order until repairs finish</span>
+            </li>
           </ul>
           <div class="actions">
-            <a class="btn btn-ghost" href="features.html">Explore housekeeping tools <span class="arrow"
+            <a class="btn btn-primary" href="features.html">Explore housekeeping tools <span class="arrow"
                 aria-hidden="true">&#8599;</span></a>
           </div>
         </div>
-        <div class="photo-frame reveal d1">
+        <div class="photo-frame reveal">
           <img src="assets/img/motel-room-clean.jpg" alt="Clean and inspected independent motel King guest room"
             loading="lazy">
-          <span class="photo-badge"><b>VI Inspected</b> · Ready for tonight's arrivals</span>
         </div>
       </div>
+      <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b0e10" d="M0,28 C360,72 1080,-6 1440,34 L1440,72 L0,72 Z"/></svg>
     </section>
 
-    <section class="section">
+    <section class="section night" id="readability">
+      <div class="wrap readability-split">
+        <div class="reveal">
+          <p class="kicker">Built for readability</p>
+          <h2>Status colors you can tell apart at 2 AM</h2>
+          <p style="margin-top:14px; max-width:52ch">Operators using older motel software complain about two things: room colors that look alike and pale grey text that is hard to read. We fixed both from day one.</p>
+
+          <ul class="legend-grid" id="status-legend">
+            <li class="active" data-status="vc" data-code="VC" data-label="Vacant clean, ready to sell"><span class="chip vc">VC</span> Vacant clean, ready to sell</li>
+            <li data-status="vi" data-code="VI" data-label="Inspected and verified"><span class="chip vi">VI</span> Inspected and verified</li>
+            <li data-status="vd" data-code="VD" data-label="Vacant dirty, needs cleaning"><span class="chip vd">VD</span> Vacant dirty, needs cleaning</li>
+            <li data-status="oc" data-code="OC" data-label="Occupied in-house guest"><span class="chip oc">OC</span> Occupied in-house guest</li>
+            <li data-status="ar" data-code="AR" data-label="Arriving today"><span class="chip ar">AR</span> Arriving today</li>
+            <li data-status="do" data-code="DO" data-label="Due out today"><span class="chip do">DO</span> Due out today</li>
+            <li data-status="ooo" data-code="OOO" data-label="Out of order (maintenance)"><span class="chip ooo">OOO</span> Out of order (maintenance)</li>
+            <li data-status="oos" data-code="OOS" data-label="Out of service (hold)"><span class="chip oos">OOS</span> Out of service (hold)</li>
+          </ul>
+
+          <div class="readability-notes">
+            <div>
+              <h3>Color plus letter code</h3>
+              <p>Every room status pairs a distinct color with a clear letter code, so staff never have to guess from color alone.</p>
+            </div>
+            <div>
+              <h3>High-contrast ink</h3>
+              <p>All text uses dark, high-contrast ink.</p>
+            </div>
+            <div>
+              <h3>Zoom to fit more rooms</h3>
+              <p>Zoom the layout out to fit more rooms on one screen.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="status-stage reveal d1">
+          <div class="status-card vc" id="status-card" aria-live="polite">
+            <span class="status-room">Room 108</span>
+            <strong class="status-code" id="status-code">VC</strong>
+            <span class="status-desc" id="status-desc">Vacant clean, ready to sell</span>
+          </div>
+          <p class="status-caption">One room, every status, same clear ink</p>
+        </div>
+      </div>
+      <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffffff" d="M0,36 C420,-6 1020,72 1440,26 L1440,72 L0,72 Z"/></svg>
+    </section>
+
+    <section class="section" hidden>
       <div class="wrap">
         <p class="kicker reveal">Everything in one place</p>
         <h2 class="reveal">What comes inside Syncura Stay</h2>
@@ -436,42 +375,43 @@
           </article>
         </div>
       </div>
+      <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffffff" d="M0,28 C360,72 1080,-6 1440,34 L1440,72 L0,72 Z"/></svg>
     </section>
 
     <section class="section white">
       <div class="wrap">
-        <div class="zigzag" style="margin-bottom:20px">
-          <div class="reveal">
+        <div class="deploy-banner reveal">
+          <div class="deploy-intro">
             <p class="kicker">Flexible deployment</p>
             <h2>Built for independent motels, customizable for groups</h2>
-            <p class="lead" style="margin-top:14px">Syncura Stay is priced to stay budget-friendly for single-property
-              independent motels, while offering full customization and white-label options for multi-property owners
-              and franchise groups.</p>
+            <p>Syncura Stay is priced to stay budget-friendly for single-property independent motels, while offering full customization and white-label options for multi-property owners and franchise groups.</p>
           </div>
-          <div class="photo-frame reveal d1">
-            <img src="assets/img/motel-exterior-dusk.jpg" alt="Independent U.S. motor lodge exterior at twilight"
-              loading="lazy">
-            <span class="photo-badge"><b>15 to 100+ rooms</b> · Independent &amp; multi-property</span>
-          </div>
+          <ul class="deploy-points">
+            <li><strong>Live in days, not months</strong><span>Fast setup around your exact room types and tax rules.</span></li>
+            <li><strong>Isolated property data</strong><span>Each motel runs in its own account with role-based staff access.</span></li>
+            <li><strong>Grows with your portfolio</strong><span>Start with one motel or customize for multiple properties.</span></li>
+          </ul>
         </div>
-        <div class="cards">
-          <article class="card half reveal">
+
+        <div class="deploy-cards">
+          <article class="deploy-card deploy-light reveal">
+            <span class="deploy-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
             <span class="card-tag">Primary focus</span>
             <h3>Independent motels (15 to 100+ rooms)</h3>
-            <p>Get modern front desk software with Tab View speed, weekly and monthly rates, and night audit without
-              paying for bloated enterprise add-ons you never use.</p>
-            <ul class="ticks">
+            <p>Get modern front desk software with Tab View speed, weekly and monthly rates, and night audit without paying for bloated enterprise add-ons you never use.</p>
+            <ul class="check-list">
               <li>Budget-friendly quote sized to your room count</li>
               <li>Fast staff onboarding with minimal training</li>
               <li>Full 30-day free live demo before you commit</li>
             </ul>
           </article>
-          <article class="card half reveal d1">
+
+          <article class="deploy-card deploy-teal reveal d1">
+            <span class="deploy-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>
             <span class="card-tag">Custom &amp; white-label</span>
             <h3>Franchise &amp; multi-property groups</h3>
-            <p>Running multiple properties or looking to license our PMS under your own brand? We offer custom
-              workflows, multi-property setups and white-label branding.</p>
-            <ul class="ticks">
+            <p>Running multiple properties or looking to license our PMS under your own brand? We offer custom workflows, multi-property setups and white-label branding.</p>
+            <ul class="check-list">
               <li>White-label branding with your own logo and domain</li>
               <li>Custom feature workflows tailored to your group</li>
               <li>Dedicated onboarding and rollout support</li>
@@ -479,23 +419,24 @@
           </article>
         </div>
       </div>
+      <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b0e10" d="M0,36 C420,-6 1020,72 1440,26 L1440,72 L0,72 Z"/></svg>
     </section>
 
     <section class="section night">
       <div class="wrap">
         <p class="kicker reveal">Free one-month demo</p>
         <h2 class="reveal">Try Syncura Stay through a full month of real shifts</h2>
-        <div class="cards">
-          <article class="card dark reveal"><span class="card-tag">Step 01</span>
+        <div class="cards demo-steps reveal">
+          <article class="card dark"><span class="card-tag">Step 01</span>
             <h3>Share your room count</h3>
             <p>Tell us how many rooms you have and what you use at the desk today. Email, call or use our quick form.
             </p>
           </article>
-          <article class="card dark reveal d1"><span class="card-tag">Step 02</span>
+          <article class="card dark"><span class="card-tag">Step 02</span>
             <h3>Walk through your workflow</h3>
             <p>We run a 20-minute walkthrough covering your front desk check-ins, weekly rates and night audit.</p>
           </article>
-          <article class="card dark reveal d2"><span class="card-tag">Step 03</span>
+          <article class="card dark"><span class="card-tag">Step 03</span>
             <h3>Use it free for 30 days</h3>
             <p>Let your desk staff test it on real shifts for a full month before you decide or ask for a quote.</p>
           </article>
@@ -506,66 +447,100 @@
           <a class="btn btn-ghost" href="tel:+916353998212">Call +91 63539 98212</a>
         </div>
       </div>
+      <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#f6f5f0" d="M0,28 C360,72 1080,-6 1440,34 L1440,72 L0,72 Z"/></svg>
     </section>
 
-    <section class="section white">
-      <div class="wrap split">
-        <div class="sticky">
+    <section class="section">
+      <div class="wrap">
+        <div class="faq-head reveal">
           <p class="kicker">Questions</p>
           <h2>Answers before you book a demo</h2>
           <p>Clear, direct answers about what Syncura Stay does today.</p>
         </div>
-        <div class="faq">
-          <details>
-            <summary>What is Syncura Stay?</summary>
-            <p>Syncura Stay is web-based property management software for independent motels and small hotels. It covers
-              check-in, reservations, room status, guest folios, payments, housekeeping, maintenance, night audit and
-              reports in one system.</p>
+
+        <div class="faq-grid reveal">
+          <details class="faq-card" open>
+            <summary><span class="faq-num">01</span><span class="faq-q">What is Syncura Stay?</span></summary>
+            <p>Motel management software for the front desk: Room Board, Quick Stay check-in, weekly and monthly stays, housekeeping and night audit on one clear screen.</p>
           </details>
-          <details>
-            <summary>What size of property is it built for?</summary>
+          <details class="faq-card">
+            <summary><span class="faq-num">02</span><span class="faq-q">What size of property is it built for?</span></summary>
             <p>It is designed for independent U.S. properties with roughly 15 to 100 or more rooms.</p>
           </details>
-          <details>
-            <summary>Does it work on a Mac?</summary>
-            <p>Yes. It runs in a modern browser on Mac and Windows, and it can be installed to the desktop like an app.
-              An internet connection is needed. The ID scanner bridge is set up on the front desk computer, so ask us
-              about your hardware during the demo.</p>
+          <details class="faq-card">
+            <summary><span class="faq-num">03</span><span class="faq-q">Does it work on a Mac?</span></summary>
+            <p>Yes. It runs in a modern browser on Mac and Windows, and it can be installed to the desktop like an app. An internet connection is needed. The ID scanner bridge is set up on the front desk computer, so ask us about your hardware during the demo.</p>
           </details>
-          <details>
-            <summary>Does it include online booking, channel manager or card processing?</summary>
-            <p>Not today. Syncura Stay focuses on front desk and back office operations. You can record cash, card and
-              check payments on the folio, while your card terminal and online travel agency accounts stay as they are.
-            </p>
+          <details class="faq-card">
+            <summary><span class="faq-num">04</span><span class="faq-q">Does it include online booking, channel manager or card processing?</span></summary>
+            <p>Not today. Syncura Stay focuses on front desk and back office operations. You can record cash, card and check payments on the folio, while your card terminal and online travel agency accounts stay as they are.</p>
           </details>
-          <details>
-            <summary>Is there a free demo?</summary>
-            <p>Yes. We offer a free one-month demo so you and your staff can try Syncura Stay before deciding. <a
-                href="demo.html">Request your free month</a>.</p>
+          <details class="faq-card">
+            <summary><span class="faq-num">05</span><span class="faq-q">Is there a free demo?</span></summary>
+            <p>Yes. We offer a free one-month demo so you and your staff can try Syncura Stay before deciding. <a href="demo.html">Request your free month</a>.</p>
           </details>
-          <details>
-            <summary>How much does it cost?</summary>
-            <p>Pricing depends on your property, so we quote it after a short conversation about your rooms and
-              workflow. <a href="demo.html">Request a quote</a>.</p>
+          <details class="faq-card">
+            <summary><span class="faq-num">06</span><span class="faq-q">How much does it cost?</span></summary>
+            <p>Pricing depends on your property, so we quote it after a short conversation about your rooms and workflow. <a href="demo.html">Request a quote</a>.</p>
           </details>
-          <details>
-            <summary>Is each motel's data kept separate?</summary>
-            <p>Yes. Every property is a separate account in the system, staff only see their own motel, and each person
-              gets permissions that match their job.</p>
+          <details class="faq-card">
+            <summary><span class="faq-num">07</span><span class="faq-q">Is each motel's data kept separate?</span></summary>
+            <p>Yes. Every property is a separate account in the system, staff only see their own motel, and each person gets permissions that match their job.</p>
           </details>
+
+          <div class="faq-cta">
+            <h3>Still have a question?</h3>
+            <p>Ask it live. Start your free demo and we will walk you through it.</p>
+            <a class="btn btn-primary" href="demo.html">Start 1-month free demo</a>
+          </div>
         </div>
       </div>
+      <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b7a72" d="M0,36 C420,-6 1020,72 1440,26 L1440,72 L0,72 Z"/></svg>
     </section>
 
-    <section class="cta section tight">
-      <div class="wrap reveal">
-        <div>
+    <section class="cta section">
+      <div class="wrap cta-split">
+        <div class="reveal">
+          <p class="kicker">Your free month</p>
           <h2>See it with your own room list</h2>
-          <p>Tell us how many rooms you have and how you check guests in today. We will set up a walkthrough around your
-            desk.</p>
+          <p>Tell us how many rooms you have and how you check guests in today. We will set up a walkthrough around your desk.</p>
+          <ul class="check-list">
+            <li>30-day free live demo</li>
+            <li>Works on Mac and Windows</li>
+            <li>Quote sized to your room count</li>
+          </ul>
         </div>
-        <a class="btn" href="demo.html">Get your free month <span class="arrow" aria-hidden="true">&rarr;</span></a>
+
+        <form class="cta-form reveal d1" id="home-demo-form">
+          <h3>Get your free month</h3>
+          <div>
+            <label for="h-rooms">How many rooms do you have?</label>
+            <select id="h-rooms" name="Rooms" required>
+              <option value="15 to 30 rooms">15 to 30 rooms</option>
+              <option value="31 to 60 rooms">31 to 60 rooms</option>
+              <option value="61 to 100 rooms">61 to 100 rooms</option>
+              <option value="Over 100 rooms">Over 100 rooms</option>
+              <option value="Under 15 rooms">Under 15 rooms</option>
+            </select>
+          </div>
+          <div>
+            <label for="h-current">How do you check guests in today?</label>
+            <select id="h-current" name="Current system" required>
+              <option value="Paper log">Paper log</option>
+              <option value="Spreadsheets">Spreadsheets</option>
+              <option value="Older desktop software">Older desktop software</option>
+              <option value="Other cloud PMS">Other cloud PMS</option>
+            </select>
+          </div>
+          <div>
+            <label for="h-email">Email</label>
+            <input id="h-email" type="email" name="Email" placeholder="you@yourmotel.com" autocomplete="email" required>
+          </div>
+          <button class="btn cta-submit" type="submit">Get your free month <span class="arrow" aria-hidden="true">&rarr;</span></button>
+          <p class="cta-note" id="home-form-status" role="status">One quick walkthrough. No commitment.</p>
+        </form>
       </div>
+      <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b0e10" d="M0,28 C360,72 1080,-6 1440,34 L1440,72 L0,72 Z"/></svg>
     </section>
   </main>
 
