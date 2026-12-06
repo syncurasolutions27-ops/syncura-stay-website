@@ -26,9 +26,12 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
+<header class="site-head transparent">
   <div class="wrap head-row">
-    <a class="brand" href="./"><img src="assets/img/logo.svg" alt="Syncura Stay home" width="176" height="45"></a>
+    <a class="brand" href="./">
+      <img class="logo-light" src="assets/img/logo-reverse.svg" alt="Syncura Stay home" width="176" height="45">
+      <img class="logo-dark" src="assets/img/logo.svg" alt="Syncura Stay home" width="176" height="45">
+    </a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="features.html">Features</a>
@@ -41,45 +44,157 @@
 </header>
 <main id="main">
 
-<section class="page-hero night">
-  <div class="wrap split">
+<section class="page-hero night id-scanner-hero">
+  <div class="wrap id-hero-split">
     <div>
-            <h1 style="color:#fff">ID scanner check-in for motels</h1>
-      <p class="lead" style="color:#c4cbcd">Put the guest's driver license in the Ambir nScan 690gt and the check-in form fills itself. Less typing at rush hour, fewer misspelled names and a verified record of every stay.</p>
-      <div class="actions"><a class="btn btn-primary" href="demo.html">Start your free month <span class="arrow" aria-hidden="true">&rarr;</span></a></div>
+      <p class="kicker">ID scanner check-in</p>
+      <h1 style="color:#fff">ID scanner check-in <em>for motels</em></h1>
+      <p class="lead" style="color:#cbd5e1">Put the guest's driver license in the Ambir nScan 690gt and the check-in form fills itself. Less typing at rush hour, fewer misspelled names and a verified record of every stay.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="demo.html">Start your free month <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      </div>
     </div>
-    <div class="scan" aria-label="Illustration of an ID being scanned with sample details">
-      <div class="id-card">
+
+    <div class="id-demo-stage" aria-label="Live ID scan to check-in form demo">
+      <div class="id-card-tilted">
+        <div class="scan-beam" aria-hidden="true"></div>
         <div class="id-photo"></div>
-        <dl><dt>Name</dt><dd>Jordan Sample</dd><dt>DOB</dt><dd>04/12/1988</dd><dt>City</dt><dd>Springfield, OH</dd><dt>Exp</dt><dd>04/12/2030</dd></dl>
+        <dl>
+          <dt>Name</dt><dd>Jordan Sample</dd>
+          <dt>DOB</dt><dd>04/12/1988</dd>
+          <dt>City</dt><dd>Springfield, OH</dd>
+          <dt>Exp</dt><dd>04/12/2030</dd>
+        </dl>
         <div class="barcode"></div>
       </div>
-      <p>Sample scan preview (Ambir nScan 690gt bridge · OCR + AAMVA PDF417 barcode)</p>
+
+      <div class="checkin-form-card" id="id-scan-form">
+        <div class="checkin-form-head">
+          <strong>Check-in form</strong>
+          <span class="scan-status" id="scan-status">Scanning...</span>
+        </div>
+        <div class="checkin-row"><span>Guest name</span><strong id="sf-name"></strong></div>
+        <div class="checkin-row"><span>Date of birth</span><strong id="sf-dob"></strong></div>
+        <div class="checkin-row"><span>City, state</span><strong id="sf-city"></strong></div>
+        <div class="checkin-row"><span>License expires</span><strong id="sf-exp"></strong></div>
+      </div>
     </div>
   </div>
+  <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#f6f5f0" d="M0,28 C360,72 1080,-6 1440,34 L1440,72 L0,72 Z"/></svg>
 </section>
 
 <section class="section">
-  <div class="wrap split">
-    <div class="sticky"><p class="kicker">How it works</p><h2>Three steps at the counter</h2><p>Our local bridge connects the Ambir nScan 690gt directly to your Syncura Stay browser tab.</p></div>
-    <ol class="timeline">
-      <li class="reveal"><time>Step 1</time><div><h3>Insert the ID card</h3><p>The Ambir nScan 690gt duplex feeder scans both sides of the driver license or state ID in color.</p></div></li>
-      <li class="reveal d1"><time>Step 2</time><div><h3>Details are decoded automatically</h3><p>The AAMVA PDF417 barcode on the back fills name, address, DOB, issuing state and expiration date, while the card photo is cropped cleanly.</p></div></li>
-      <li class="reveal d2"><time>Step 3</time><div><h3>Verify and finish check-in</h3><p>Compare the screen with the physical card, rotate an image if needed, and save the guest record in one click.</p></div></li>
-    </ol>
+  <div class="wrap">
+    <div class="steps-head">
+      <div>
+        <p class="kicker">How it works</p>
+        <h2>Three steps at the counter</h2>
+      </div>
+      <p class="lead">Our local bridge connects the Ambir nScan 690gt directly to your Syncura Stay browser tab.</p>
+    </div>
+
+    <div class="steps-3">
+      <article class="step-card reveal">
+        <div class="step-pic" aria-hidden="true">
+          <div class="pic-slot-wrap">
+            <div class="pic-card-insert">
+              <span class="mini-avatar"></span>
+              <span class="mini-lines"><i></i><i></i></span>
+            </div>
+            <div class="pic-slot"></div>
+          </div>
+        </div>
+        <div class="step-body">
+          <span class="step-num">01</span>
+          <h3>Insert the ID card</h3>
+          <p>The Ambir nScan 690gt duplex feeder scans both sides of the driver license or state ID in color.</p>
+        </div>
+      </article>
+
+      <span class="step-arrow" aria-hidden="true">&rarr;</span>
+
+      <article class="step-card reveal d1">
+        <div class="step-pic" aria-hidden="true">
+          <div class="pic-decode-wrap">
+            <div class="pic-barcode">
+              <span class="pic-beam"></span>
+            </div>
+            <div class="pic-chips">
+              <span>Name</span>
+              <span>Address</span>
+              <span>DOB</span>
+              <span>Issuing state</span>
+              <span>Expiration</span>
+            </div>
+          </div>
+        </div>
+        <div class="step-body">
+          <span class="step-num">02</span>
+          <h3>Details are decoded automatically</h3>
+          <p>The AAMVA PDF417 barcode on the back fills name, address, DOB, issuing state and expiration date, while the card photo is cropped cleanly.</p>
+        </div>
+      </article>
+
+      <span class="step-arrow" aria-hidden="true">&rarr;</span>
+
+      <article class="step-card reveal d2">
+        <div class="step-pic" aria-hidden="true">
+          <div class="pic-verify-wrap">
+            <div class="pic-photo-crop"></div>
+            <div class="pic-save-btn">
+              <span class="lbl-save">Save guest record</span>
+              <span class="lbl-saved">Saved &#10003;</span>
+            </div>
+          </div>
+        </div>
+        <div class="step-body">
+          <span class="step-num">03</span>
+          <h3>Verify and finish check-in</h3>
+          <p>Compare the screen with the physical card, rotate an image if needed, and save the guest record in one click.</p>
+        </div>
+      </article>
+    </div>
   </div>
+  <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffffff" d="M0,36 C420,-6 1020,72 1440,26 L1440,72 L0,72 Z"/></svg>
 </section>
 
 <section class="section white">
-  <div class="wrap split">
-    <div class="sticky"><p class="kicker">Questions</p><h2>Scanner setup answers</h2></div>
-    <div class="faq">
-      <details><summary>Which scanner does Syncura Stay work with?</summary><p>The Ambir nScan 690gt duplex card scanner.</p></details>
-      <details><summary>What is read from the ID?</summary><p>For U.S. driver licenses and state IDs, the barcode on the back is decoded to fill guest details such as name, address, date of birth and ID number. Card images and a cropped photo are attached for the front desk to verify.</p></details>
-      <details><summary>Does it run on a Mac?</summary><p>Live scanning uses the Windows scanner driver on the front desk computer connected to the scanner. The rest of Syncura Stay runs in the browser on both Mac and Windows.</p></details>
-      <details><summary>What if a card does not read?</summary><p>Staff can re-scan the card or type the details in by hand. Always compare the screen with the physical ID before saving.</p></details>
+  <div class="wrap">
+    <div class="faq-head reveal">
+      <p class="kicker">Questions</p>
+      <h2>Scanner setup answers</h2>
+      <p>Clear answers on supported hardware, barcode reading and desk setup.</p>
+    </div>
+
+    <div class="faq-grid reveal">
+      <details class="faq-card" open>
+        <summary><span class="faq-num">01</span><span class="faq-q">Which scanner does Syncura Stay work with?</span></summary>
+        <p>The Ambir nScan 690gt duplex card scanner.</p>
+      </details>
+      <details class="faq-card">
+        <summary><span class="faq-num">02</span><span class="faq-q">What is read from the ID?</span></summary>
+        <p>For U.S. driver licenses and state IDs, the barcode on the back is decoded to fill guest details such as name, address, date of birth and ID number. Card images and a cropped photo are attached for the front desk to verify.</p>
+      </details>
+      <details class="faq-card">
+        <summary><span class="faq-num">03</span><span class="faq-q">Does it run on a Mac?</span></summary>
+        <p>Live scanning uses the Windows scanner driver on the front desk computer connected to the scanner. The rest of Syncura Stay runs in the browser on both Mac and Windows.</p>
+      </details>
+      <details class="faq-card">
+        <summary><span class="faq-num">04</span><span class="faq-q">What if a card does not read?</span></summary>
+        <p>Staff can re-scan the card or type the details in by hand. Always compare the screen with the physical ID before saving.</p>
+      </details>
+      <details class="faq-card">
+        <summary><span class="faq-num">05</span><span class="faq-q">Can we test the scanner during our free demo?</span></summary>
+        <p>Yes. During your walkthrough we check your front desk setup and help you test the Ambir nScan 690gt bridge on real shifts during your free month.</p>
+      </details>
+      <div class="faq-cta">
+        <h3>Still have a question?</h3>
+        <p>Ask it live. Start your free demo and we will walk you through your scanner setup.</p>
+        <a class="btn btn-primary" href="demo.html">Start 1-month free demo</a>
+      </div>
     </div>
   </div>
+  <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b7a72" d="M0,28 C360,72 1080,-6 1440,34 L1440,72 L0,72 Z"/></svg>
 </section>
 
 <section class="cta section tight">
@@ -87,6 +202,7 @@
     <div><h2>Already have a card scanner?</h2><p>Tell us the model during your demo call. If it is not the one we support today, we will let you know upfront.</p></div>
     <a class="btn" href="demo.html">Get your free month <span class="arrow" aria-hidden="true">&rarr;</span></a>
   </div>
+  <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b0e10" d="M0,36 C420,-6 1020,72 1440,26 L1440,72 L0,72 Z"/></svg>
 </section>
 </main>
 

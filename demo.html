@@ -26,7 +26,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
+<header class="site-head transparent transparent-light">
   <div class="wrap head-row">
     <a class="brand" href="./"><img src="assets/img/logo.svg" alt="Syncura Stay home" width="176" height="45"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
@@ -42,32 +42,37 @@
 <main id="main">
 
 <section class="page-hero">
-  <div class="wrap split">
-    <div>
-      <h1>Get a free one-month demo</h1>
-      <p class="lead">Tell us about your motel. We will reply to arrange a 20-minute walkthrough and set up your free month.</p>
-      <ul class="ticks" style="margin-top:20px">
-        <li>One full month to try Syncura Stay on real shifts, free</li>
-        <li>A walkthrough tailored to your daily desk routine</li>
-        <li>Straight answers on what is and is not included</li>
-        <li>A custom quote based on your property size</li>
-      </ul>
-      <p style="margin-top:24px">Email: <a href="mailto:info@syncurastay.com">info@syncurastay.com</a><br>Phone: <a href="tel:+916353998212">+91 63539 98212</a></p>
-      <p class="note">Shreeji Signature, near Reliance Cross Road, opposite Aashka Hospital, Sargasan, Gandhinagar, Gujarat 382419, India</p>
+  <div class="wrap">
+    <div class="demo-shell reveal in">
+      <div class="demo-aside">
+        <h1>Get a free one-month demo</h1>
+        <p class="lead">Tell us about your motel. We will reply to arrange a 20-minute walkthrough and set up your free month.</p>
+        <ul class="demo-list">
+          <li>One full month to try Syncura Stay on real shifts, free</li>
+          <li>A walkthrough tailored to your daily desk routine</li>
+          <li>Straight answers on what is and is not included</li>
+          <li>A custom quote based on your property size</li>
+        </ul>
+        <div class="demo-contact">
+          <p>Email: <a href="mailto:info@syncurastay.com">info@syncurastay.com</a><br>Phone: <a href="tel:+916353998212">+91 63539 98212</a></p>
+          <p class="demo-addr">Shreeji Signature, near Reliance Cross Road, opposite Aashka Hospital, Sargasan, Gandhinagar, Gujarat 382419, India</p>
+        </div>
+      </div>
+      <form id="quote-form">
+        <div><label for="f-name">Your name</label><input id="f-name" name="Name" autocomplete="name" required></div>
+        <div><label for="f-motel">Motel name</label><input id="f-motel" name="Motel name" autocomplete="organization" required></div>
+        <div><label for="f-email">Email</label><input id="f-email" type="email" name="Email" autocomplete="email" required></div>
+        <div><label for="f-phone">Phone (optional)</label><input id="f-phone" type="tel" name="Phone" autocomplete="tel"></div>
+        <div><label for="f-city">City and state</label><input id="f-city" name="City and state" required></div>
+        <div><label for="f-rooms">Number of rooms</label><select id="f-rooms" name="Rooms" required><option value="">Select</option><option>Under 15</option><option>15 to 30</option><option>31 to 60</option><option>61 to 100</option><option>Over 100</option></select></div>
+        <div class="full"><label for="f-note">What do you use today, and what slows your desk down?</label><textarea id="f-note" name="Notes"></textarea></div>
+        <div class="full"><button class="btn btn-primary" type="submit">Request my free month <span class="arrow" aria-hidden="true">&rarr;</span></button></div>
+        <p class="form-status" id="form-status" role="status"></p>
+        <noscript><p class="full">Please email your details to <a href="mailto:info@syncurastay.com">info@syncurastay.com</a>.</p></noscript>
+      </form>
     </div>
-    <form id="quote-form">
-      <div><label for="f-name">Your name</label><input id="f-name" name="Name" autocomplete="name" required></div>
-      <div><label for="f-motel">Motel name</label><input id="f-motel" name="Motel name" autocomplete="organization" required></div>
-      <div><label for="f-email">Email</label><input id="f-email" type="email" name="Email" autocomplete="email" required></div>
-      <div><label for="f-phone">Phone (optional)</label><input id="f-phone" type="tel" name="Phone" autocomplete="tel"></div>
-      <div><label for="f-city">City and state</label><input id="f-city" name="City and state" required></div>
-      <div><label for="f-rooms">Number of rooms</label><select id="f-rooms" name="Rooms" required><option value="">Select</option><option>Under 15</option><option>15 to 30</option><option>31 to 60</option><option>61 to 100</option><option>Over 100</option></select></div>
-      <div class="full"><label for="f-note">What do you use today, and what slows your desk down?</label><textarea id="f-note" name="Notes"></textarea></div>
-      <div class="full"><button class="btn btn-primary" type="submit">Request my free month <span class="arrow" aria-hidden="true">&rarr;</span></button></div>
-      <p class="form-status" id="form-status" role="status">Submitting opens your email app and copies your answers to your clipboard so you can also paste into Gmail.</p>
-      <noscript><p class="full">Please email your details to <a href="mailto:info@syncurastay.com">info@syncurastay.com</a>.</p></noscript>
-    </form>
   </div>
+  <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b0e10" d="M0,28 C360,72 1080,-6 1440,34 L1440,72 L0,72 Z"/></svg>
 </section>
 </main>
 

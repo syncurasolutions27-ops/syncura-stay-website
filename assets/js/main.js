@@ -184,11 +184,17 @@
   var closeVideo = document.getElementById('close-video');
 
   if (hero && playCursor && introModal && introVideo) {
+    function hidePlayCursor() {
+      playCursor.classList.remove('visible');
+      hero.classList.remove('play-active');
+    }
+
     hero.addEventListener('mousemove', function (e) {
-      var overInteractive = e.target.closest('a, button');
-      if (overInteractive) {
-        playCursor.classList.remove('visible');
-        hero.classList.remove('play-active');
+      var rect = hero.getBoundingClientRect();
+      var inHero = e.clientY >= rect.top && e.clientY <= rect.bottom - 20;
+      var overInteractive = e.target.closest('a, button, .hero-curve');
+      if (!inHero || overInteractive) {
+        hidePlayCursor();
         return;
       }
       playCursor.style.left = e.clientX + 'px';
@@ -197,10 +203,8 @@
       hero.classList.add('play-active');
     });
 
-    hero.addEventListener('mouseleave', function () {
-      playCursor.classList.remove('visible');
-      hero.classList.remove('play-active');
-    });
+    hero.addEventListener('mouseleave', hidePlayCursor);
+    window.addEventListener('scroll', hidePlayCursor, { passive: true });
 
     hero.addEventListener('click', function (e) {
       if (e.target.closest('a, button')) { return; }
@@ -264,5 +268,48 @@
     storyItems.forEach(function (item) {
       item.addEventListener('click', function () { setActiveStory(item); });
     });
+  }
+
+  // ID Scanner page: auto-fill check-in form fields sequentially as scanner sweeps
+  var sfName = document.getElementById('sf-name');
+  var sfDob = document.getElementById('sf-dob');
+  var sfCity = document.getElementById('sf-city');
+  var sfExp = document.getElementById('sf-exp');
+  var scanStatus = document.getElementById('scan-status');
+
+  if (sfName && sfDob && sfCity && sfExp && scanStatus) {
+    var fields = [
+      { el: sfName, val: 'Jordan Sample' },
+      { el: sfDob, val: '04/12/1988' },
+      { el: sfCity, val: 'Springfield, OH' },
+      { el: sfExp, val: '04/12/2030' }
+    ];
+
+    function runScanCycle() {
+      scanStatus.textContent = 'Scanning...';
+      scanStatus.classList.remove('done');
+      fields.forEach(function (f) { f.el.textContent = ''; });
+
+      fields.forEach(function (f, i) {
+        setTimeout(function () {
+          var text = f.val;
+          var pos = 0;
+          var typer = setInterval(function () {
+            pos++;
+            f.el.textContent = text.slice(0, pos);
+            if (pos >= text.length) {
+              clearInterval(typer);
+              if (i === fields.length - 1) {
+                scanStatus.textContent = 'Verified';
+                scanStatus.classList.add('done');
+              }
+            }
+          }, 32);
+        }, 450 + i * 520);
+      });
+    }
+
+    runScanCycle();
+    setInterval(runScanCycle, 4600);
   }
 })();

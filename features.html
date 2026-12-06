@@ -26,9 +26,12 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
+<header class="site-head transparent">
   <div class="wrap head-row">
-    <a class="brand" href="./"><img src="assets/img/logo.svg" alt="Syncura Stay home" width="176" height="45"></a>
+    <a class="brand" href="./">
+      <img class="logo-light" src="assets/img/logo-reverse.svg" alt="Syncura Stay home" width="176" height="45">
+      <img class="logo-dark" src="assets/img/logo.svg" alt="Syncura Stay home" width="176" height="45">
+    </a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="features.html" aria-current="page">Features</a>
@@ -41,20 +44,74 @@
 </header>
 <main id="main">
 
-<section class="page-hero">
-  <div class="wrap hero-split">
-    <div>
+<section class="page-hero night features-hero">
+  <div class="wrap hero-split fhero-split">
+    <div class="fhero-copy">
       <p class="kicker">Platform features</p>
-      <h1>Motel PMS features, from check-in to night audit</h1>
-      <p class="lead">Everything listed on this page is built and ready in Syncura Stay today. Scroll through each module below to see how it works at your desk.</p>
+      <h1 style="color:#fff">Motel PMS features, from check-in to <em>night audit</em></h1>
+      <p class="lead" style="color:#cbd5e1">Everything listed on this page is built and ready in Syncura Stay today. Scroll through each module below to see how it works at your desk.</p>
       <div class="actions">
         <a class="btn btn-primary" href="demo.html">Start 1-month free demo <span class="arrow" aria-hidden="true">&#8599;</span></a>
       </div>
     </div>
-    <div class="features-hero-media reveal in">
-      <img src="assets/img/features-hero-screens.jpg" alt="Syncura Stay PMS dashboard, guest list, reports and help guide screens">
+
+    <div class="fhero-stage" aria-label="Syncura Stay dashboard, reports, guest list and help guide preview">
+      <div class="fwin win-reports">
+        <div class="fwin-bar"><span></span><span></span><span></span></div>
+        <div class="fwin-body">
+          <div class="fwin-row-head"><strong>Reports &amp; Occupancy</strong><span class="fchip">Export</span></div>
+          <div class="fwin-bar-track"><i style="width:76%"></i></div>
+          <div class="fwin-bar-track"><i style="width:52%"></i></div>
+        </div>
+      </div>
+
+      <div class="fwin win-dash">
+        <div class="fwin-bar"><span></span><span></span><span></span></div>
+        <div class="fwin-body">
+          <div class="fwin-row-head"><strong>ABC Motel</strong><span class="fbtn">+ Quick Stay</span></div>
+          <div class="fwin-kpis">
+            <div><span>Occupancy</span><b>82%</b></div>
+            <div><span>Arrivals</span><b>6</b></div>
+            <div><span>Departures</span><b>4</b></div>
+            <div><span>Dirty</span><b>3</b></div>
+            <div><span>Out of order</span><b>1</b></div>
+          </div>
+          <p class="fwin-sub">Today's financial snapshot</p>
+          <div class="fwin-fin">
+            <div><span>Room revenue</span><b>$534.85</b></div>
+            <div><span>Tax</span><b>$39.58</b></div>
+            <div><span>Cash</span><b>$237.50</b></div>
+            <div><span>Balance due</span><b>$135.12</b></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fwin win-guests">
+        <div class="fwin-bar"><span></span><span></span><span></span></div>
+        <div class="fwin-body">
+          <div class="ftable-row ftable-head"><span>Guest</span><span>Room</span><span>Check-in</span><span>Check-out</span><span>Balance</span></div>
+          <div class="ftable-row"><b>Jordan Sample</b><span>102</span><span>Dec 5</span><span>Dec 7</span><span>$0.00</span></div>
+          <div class="ftable-row"><b>M. Alvarez</b><span>112</span><span>Dec 1</span><span>Dec 8</span><span>$0.00</span></div>
+          <div class="ftable-row"><b>R. Patel</b><span>107</span><span>Dec 4</span><span>Dec 9</span><span>$68.40</span></div>
+          <div class="ftable-row"><b>S. Chen</b><span>110</span><span>Dec 6</span><span>Dec 7</span><span>$0.00</span></div>
+        </div>
+      </div>
+
+      <div class="fwin win-guide">
+        <div class="fwin-bar"><span></span><span></span><span></span></div>
+        <div class="fwin-guide-head">
+          <strong>Syncura Help Guide</strong>
+          <span>Step-by-step PMS workflow guide</span>
+        </div>
+        <div class="fwin-body">
+          <div class="flangs"><b class="on">EN</b><span>GU</span><span>HI</span></div>
+          <p class="fchat">Hi! Ask me how any Syncura Stay PMS feature works and I'll guide you step by step.</p>
+          <div class="fask"><span>Ask how a feature works...</span><b>Ask</b></div>
+        </div>
+      </div>
     </div>
   </div>
+  <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffffff" d="M0,28 C360,72 1080,-6 1440,34 L1440,72 L0,72 Z"/></svg>
 </section>
 
 <section class="section white">
@@ -172,6 +229,7 @@
       </article>
     </div>
   </div>
+  <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b7a72" d="M0,36 C420,-6 1020,72 1440,26 L1440,72 L0,72 Z"/></svg>
 </section>
 
 <section class="cta section tight">
@@ -179,6 +237,7 @@
     <div><h2>Want to see a feature working?</h2><p>Pick the part of your day that takes longest. We will start your live walkthrough right there.</p></div>
     <a class="btn" href="demo.html">Get your free month <span class="arrow" aria-hidden="true">&rarr;</span></a>
   </div>
+  <svg class="sec-curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b0e10" d="M0,28 C360,72 1080,-6 1440,34 L1440,72 L0,72 Z"/></svg>
 </section>
 </main>
 
