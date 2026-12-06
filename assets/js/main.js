@@ -224,4 +224,45 @@
       if (e.key === 'Escape' && !introModal.hidden) { closeIntroModal(); }
     });
   }
+
+  // Features page sticky-scroll editorial showcase
+  var storyItems = document.querySelectorAll('.story-item');
+  var storyFrame = document.getElementById('story-frame');
+  var storyImg = document.getElementById('story-img');
+  var storyNum = document.getElementById('story-num');
+  var storyTag = document.getElementById('story-tag');
+  var storyCaption = document.getElementById('story-caption');
+
+  if (storyItems.length && storyFrame && storyImg && storyNum && storyTag && storyCaption) {
+    var activeStory = storyItems[0];
+
+    function setActiveStory(item) {
+      if (item === activeStory) { return; }
+      activeStory = item;
+      storyItems.forEach(function (el) { el.classList.toggle('active', el === item); });
+      storyNum.textContent = item.dataset.num || '';
+      storyTag.textContent = item.dataset.tag || '';
+      storyCaption.textContent = item.dataset.caption || '';
+      if (item.dataset.img && storyImg.getAttribute('src') !== item.dataset.img) {
+        storyFrame.classList.add('switching');
+        setTimeout(function () {
+          storyImg.setAttribute('src', item.dataset.img);
+          storyFrame.classList.remove('switching');
+        }, 160);
+      }
+    }
+
+    if ('IntersectionObserver' in window) {
+      var storyObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { setActiveStory(entry.target); }
+        });
+      }, { rootMargin: '-38% 0px -45% 0px', threshold: 0 });
+      storyItems.forEach(function (item) { storyObserver.observe(item); });
+    }
+
+    storyItems.forEach(function (item) {
+      item.addEventListener('click', function () { setActiveStory(item); });
+    });
+  }
 })();
