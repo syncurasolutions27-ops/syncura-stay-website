@@ -175,4 +175,53 @@
       }
     });
   }
+
+  // Hero hover floating "Play intro" cursor + modal video player
+  var hero = document.getElementById('hero');
+  var playCursor = document.getElementById('play-cursor');
+  var introModal = document.getElementById('intro-modal');
+  var introVideo = document.getElementById('intro-video');
+  var closeVideo = document.getElementById('close-video');
+
+  if (hero && playCursor && introModal && introVideo) {
+    hero.addEventListener('mousemove', function (e) {
+      var overInteractive = e.target.closest('a, button');
+      if (overInteractive) {
+        playCursor.classList.remove('visible');
+        hero.classList.remove('play-active');
+        return;
+      }
+      playCursor.style.left = e.clientX + 'px';
+      playCursor.style.top = e.clientY + 'px';
+      playCursor.classList.add('visible');
+      hero.classList.add('play-active');
+    });
+
+    hero.addEventListener('mouseleave', function () {
+      playCursor.classList.remove('visible');
+      hero.classList.remove('play-active');
+    });
+
+    hero.addEventListener('click', function (e) {
+      if (e.target.closest('a, button')) { return; }
+      introModal.hidden = false;
+      introVideo.currentTime = 0;
+      introVideo.play().catch(function () {});
+    });
+
+    function closeIntroModal() {
+      introVideo.pause();
+      introModal.hidden = true;
+    }
+
+    if (closeVideo) {
+      closeVideo.addEventListener('click', closeIntroModal);
+    }
+    introModal.addEventListener('click', function (e) {
+      if (e.target === introModal) { closeIntroModal(); }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !introModal.hidden) { closeIntroModal(); }
+    });
+  }
 })();

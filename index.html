@@ -50,7 +50,8 @@
   </header>
 
   <main id="main">
-    <section class="hero">
+    <section class="hero" id="hero">
+      <button type="button" class="play-cursor" id="play-cursor" aria-label="Play intro video">&#9654; Play intro</button>
       <div class="wrap hero-split">
         <div class="hero-content">
           <p class="kicker">Motel management platform</p>
@@ -81,6 +82,15 @@
         <path fill="#ffffff" d="M0,28 C360,76 1080,-8 1440,36 L1440,72 L0,72 Z"/>
       </svg>
     </section>
+
+    <div class="video-modal" id="intro-modal" role="dialog" aria-modal="true" aria-label="Syncura Stay intro video" hidden>
+      <div class="video-dialog">
+        <button type="button" class="video-close" id="close-video" aria-label="Close video">&times;</button>
+        <video id="intro-video" controls playsinline preload="metadata">
+          <source src="assets/videos/launcher.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
 
     <section class="section white">
       <div class="wrap">
